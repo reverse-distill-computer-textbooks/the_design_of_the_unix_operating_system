@@ -1,0 +1,54 @@
+[
+  {
+    "title": "1. General overview",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Introduction to the kernel",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Buffer cache",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Internal representation of files",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Filesystem system calls",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Process structure",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. Process control",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Process scheduling and time",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Memory management policies",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. The I/O subsystem",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. Interprocess communication",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Multiprocessor systems",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. Distributed UNIX systems",
+    "file": "chapters/ch-13.md"
+  }
+]
